@@ -4,6 +4,9 @@ All notable changes to `fred-public-data` are documented here.
 
 ## Unreleased
 
+### Changed
+- CI: jobs are skipped when a change cannot affect them (rules in `ci.yml`).
+
 - Add the `Private :: Do Not Upload` classifier so PyPI rejects an upload of this
   distribution; the repository is not published as a package.
 
